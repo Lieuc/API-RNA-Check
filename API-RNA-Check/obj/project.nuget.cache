@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "dgSpecHash": "5SPcf7wJ1gU=",
+  "success": true,
+  "projectFilePath": "/Users/baptiste/RiderProjects/API-RNA-Check/API-RNA-Check/API-RNA-Check.csproj",
+  "expectedPackageFiles": [
+    "/Users/baptiste/.nuget/packages/microsoft.aspnetcore.openapi/9.0.8/microsoft.aspnetcore.openapi.9.0.8.nupkg.sha512",
+    "/Users/baptiste/.nuget/packages/microsoft.openapi/1.6.17/microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1900",
+      "level": "Warning",
+      "message": "Error occurred while getting package vulnerability data: Access to the path '/Users/baptiste/.local/share' is denied.",
+      "projectPath": "/Users/baptiste/RiderProjects/API-RNA-Check/API-RNA-Check/API-RNA-Check.csproj",
+      "warningLevel": 1,
+      "filePath": "/Users/baptiste/RiderProjects/API-RNA-Check/API-RNA-Check/API-RNA-Check.csproj",
+      "targetGraphs": []
+    }
+  ]
+}
